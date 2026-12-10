@@ -7,7 +7,11 @@ plugins {
 
 android {
     namespace = "com.google.samples.snippet"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.google.samples.snippet"
@@ -40,5 +44,5 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("androidx.constraintlayout:constraintlayout:2.2.2")
 
-    implementation("com.google.firebase:firebase-installations:20.0.0")
+    implementation("com.google.firebase:firebase-installations:20.0.1")
 }
